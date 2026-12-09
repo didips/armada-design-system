@@ -1,6 +1,20 @@
 {
   "name": "@armada/design-system",
   "version": "0.0.0",
+  "type": "module",
   "files": ["dist"],
-  "exports": {}
+  "exports": {
+    "./tokens.css": "./dist/tokens.css",
+    "./typography.css": "./dist/typography.css",
+    "./variants": {
+      "types": "./dist/variants.d.ts",
+      "import": "./dist/variants.js",
+      "default": "./dist/variants.js"
+    },
+    "./tokens": "./dist/tokens.js"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check:parity": "node scripts/check-parity.mjs"
+  }
 }

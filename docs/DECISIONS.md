@@ -19,3 +19,15 @@ Review of `armada-homepage`, `armada-interface`, and `armada-poc` (read only) be
 6. **Install risks for the later product PRs.** Pin a full commit SHA, not a branch. The `github:` shorthand writes a `git+ssh://` URL into the lockfile; website CI is a plain `npm ci` and Vercel has no SSH setup, so pin the public repo with `git+https://github.com/<owner>/armada-design-system.git#<sha>`. Transfer to `ship-armada` before those PRs, because the owner is part of the URL. Add an `exports` map for the CSS files before products import them; Vite will not import a file that `exports` hides.
 
 7. **The JSON is not the color source today.** Only typography is generated. Website `npm run tokens:typography` reads `src/tokens/armada-tokens.json` and writes `typography.css` plus `src/typography/variants.ts`. `tokens.css` is hand-edited. The app has no JSON and no generator. `variants.ts` differs: the website union includes `title`, `body`, and `detail`, and the app's does not. `Text` imports it in both. The generator has to keep those website variants, and this package has to ship a `variants` module or each app keeps its own file.
+
+## 2026-12-09 — Generator
+
+`npm run build` is a custom Node script, `scripts/build.mjs`, with no dependencies. Style Dictionary and `@tokens-studio/sd-transforms` are not used. The live output is not a standard token build: stable primitives sit on `:root`, theme values sit on `[data-theme]`, legacy names are `var()` aliases of the app names, and `typography.css` is the website `build-typography.mjs` output (composite classes, `calc(var(--primitives-fontSize-*) * 1px)`, the site stack, and the hardcoded 0.5 and 1.6 spacing ratios). Matching that file matters more than the tool. `dist/typography.css` is byte-identical to the website's `src/styles/typography.css`.
+
+There is still no `prepare` script. `dist/` is committed. `exports` points at `dist/tokens.css`, `dist/typography.css`, `dist/variants.js` (types in `dist/variants.d.ts`), and `dist/tokens.js`.
+
+When a token stores both an app reference and a website reference, the generator emits the app reference. The website reference is also emitted as a legacy alias, so the resolved value is the same. `tokens/armada-tokens.json` is not edited to satisfy the parity check.
+
+`tokens.css` keeps font-size primitives as unitless numbers. `tokens.js` follows every `var()` per theme and rewrites `calc(<number> * 1px)` to `<number>px`. Other resolved values stay as authored after substitution.
+
+`npm run check:parity` rebuilds, then resolves `tokens.css` plus `typography.css` for dark and light against the website and the app. `theme-overrides.css` is left out. Comparison normalizes whitespace and hex case only. Extra variables in `dist` are counted and are not failures.
