@@ -30,4 +30,6 @@ When a token stores both an app reference and a website reference, the generator
 
 `tokens.css` keeps font-size primitives as unitless numbers. `tokens.js` follows every `var()` per theme and rewrites `calc(<number> * 1px)` to `<number>px`. Other resolved values stay as authored after substitution.
 
-`npm run check:parity` rebuilds, then resolves `tokens.css` plus `typography.css` for dark and light against the website and the app. `theme-overrides.css` is left out. Comparison normalizes whitespace and hex case only. Extra variables in `dist` are counted and are not failures.
+`npm run check:parity` rebuilds, then resolves `tokens.css` plus `typography.css` for dark and light against the website and the app. Comparison normalizes whitespace and hex case only. Extra variables in `dist` are counted and are not failures.
+
+`theme-overrides.css` stays out of the parity check on purpose: the package replaces only `tokens.css` and `typography.css`, and each product keeps loading its own overrides after them.

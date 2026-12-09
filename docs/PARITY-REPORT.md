@@ -1,6 +1,12 @@
 # Parity report
 
-`npm run check:parity` rebuilds `dist/`, then resolves every custom property in `tokens.css` and `typography.css` (that load order) to its final value for `dark` and `light`. `var()` chains are followed. Whitespace is collapsed and hex is lowercased. Nothing else is rewritten. `theme-overrides.css` is not included.
+`npm run check:parity` rebuilds `dist/`, then resolves every custom property in `tokens.css` and `typography.css` (that load order) for `dark` and `light`. `var()` chains are followed, including fallbacks with nested parentheses. Whitespace is collapsed and hex is lowercased. Nothing else is rewritten.
+
+`theme-overrides.css` is excluded on purpose. The package replaces only `tokens.css` and `typography.css`. Each product keeps loading its own `theme-overrides.css` after those files.
+
+Rules inside `@media` are compared separately, per media query and per theme. Neither product's `tokens.css` or `typography.css` contains an `@media` rule, and neither does `dist`, so each theme has only the base context (`media-queries=0`).
+
+A value that still contains `var()` after resolution is a failure, even when both sides show the same text. That did not happen here.
 
 A missing variable is one the product defines for that theme and `dist` does not. A difference is a shared name whose resolved value does not match. Extra names exist only in `dist`. They are allowed.
 
@@ -8,14 +14,14 @@ A missing variable is one the product defines for that theme and `dist` does not
 
 ## Results
 
-| Product | Theme | Missing | Different | Extra | Live variables | Dist variables |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Website (`armada-homepage`) | dark | 0 | 0 | 26 | 375 | 401 |
-| Website (`armada-homepage`) | light | 0 | 0 | 26 | 375 | 401 |
-| App (`armada-interface`) | dark | 0 | 0 | 28 | 373 | 401 |
-| App (`armada-interface`) | light | 0 | 0 | 28 | 373 | 401 |
+| Product | Theme | Context | Missing | Different | Unresolved | Extra | Live variables | Dist variables |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Website (`armada-homepage`) | dark | base | 0 | 0 | 0 | 26 | 375 | 401 |
+| Website (`armada-homepage`) | light | base | 0 | 0 | 0 | 26 | 375 | 401 |
+| App (`armada-interface`) | dark | base | 0 | 0 | 0 | 28 | 373 | 401 |
+| App (`armada-interface`) | light | base | 0 | 0 | 0 | 28 | 373 | 401 |
 
-No missing names. No differing values.
+No missing names. No differing values. No unresolved `var()`. No media-query contexts.
 
 ## Extra variables
 
