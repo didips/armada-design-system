@@ -1,0 +1,3943 @@
+{
+  "cssTokens": {
+    ":root": {
+      "--primitives-color-purple-50": {
+        "value": "#f5eefb",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-100": {
+        "value": "#e8d4f6",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-200": {
+        "value": "#d4aff0",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-300": {
+        "value": "#be87e9",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-400": {
+        "value": "#b06fdf",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-500": {
+        "value": "#c491e5",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-600": {
+        "value": "#9b6cc8",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-700": {
+        "value": "#6b3fa0",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-800": {
+        "value": "#452570",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-purple-900": {
+        "value": "#291433",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-violet-500": {
+        "value": "#5227ca",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-violet-600": {
+        "value": "#431fb0",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-violet-700": {
+        "value": "#361894",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-50": {
+        "value": "#fdf6ec",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-100": {
+        "value": "#faebd4",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-200": {
+        "value": "#f5d9ae",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-300": {
+        "value": "#f3d0a0",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-400": {
+        "value": "#eab86a",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-500": {
+        "value": "#d99640",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-600": {
+        "value": "#b87a28",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-700": {
+        "value": "#8f5e1c",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-800": {
+        "value": "#634213",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-color-amber-900": {
+        "value": "#3d280b",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-xs": {
+        "value": "10",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-sm": {
+        "value": "11",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-base": {
+        "value": "13",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-md": {
+        "value": "15",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-lg": {
+        "value": "17",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-xl": {
+        "value": "20",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-2xl": {
+        "value": "24",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-3xl": {
+        "value": "32",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-4xl": {
+        "value": "44",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-5xl": {
+        "value": "60",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-6xl": {
+        "value": "64",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-7xl": {
+        "value": "80",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontSize-8xl": {
+        "value": "96",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontWeight-regular": {
+        "value": "400",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontWeight-medium": {
+        "value": "500",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontWeight-semibold": {
+        "value": "600",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontFamily-display": {
+        "value": "\"Charis SIL\"",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontFamily-ui": {
+        "value": "Geist",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontFamily-mono": {
+        "value": "\"Geist Mono\"",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-lineHeight-none": {
+        "value": "100%",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-lineHeight-tight": {
+        "value": "110%",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-lineHeight-snug": {
+        "value": "120%",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-lineHeight-normal": {
+        "value": "140%",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-lineHeight-relaxed": {
+        "value": "160%",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-letterSpacing-tighter": {
+        "value": "-0.02em",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-letterSpacing-tight": {
+        "value": "-0.01em",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-letterSpacing-normal": {
+        "value": "0em",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-letterSpacing-wide": {
+        "value": "0.02em",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-letterSpacing-wider": {
+        "value": "0.06em",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-letterSpacing-widest": {
+        "value": "0.12em",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-1": {
+        "value": "4px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-2": {
+        "value": "8px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-3": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-4": {
+        "value": "16px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-5": {
+        "value": "20px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-6": {
+        "value": "24px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-8": {
+        "value": "32px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-10": {
+        "value": "40px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-11": {
+        "value": "44px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-12": {
+        "value": "48px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-16": {
+        "value": "64px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-20": {
+        "value": "80px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-spacing-24": {
+        "value": "96px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-borderRadius-sm": {
+        "value": "4",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-borderRadius-md": {
+        "value": "6",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-borderRadius-lg": {
+        "value": "8",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-borderRadius-xl": {
+        "value": "12",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-borderRadius-2xl": {
+        "value": "16",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-borderRadius-3xl": {
+        "value": "20",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-borderRadius-full": {
+        "value": "999",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-borderWidth-default": {
+        "value": "1",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-surface-paper": {
+        "value": "#ffffff",
+        "products": [
+          "app"
+        ]
+      }
+    },
+    "[data-theme=\"dark\"]": {
+      "--primitives-color-neutral-200": {
+        "value": "#2a2830",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-neutral-0": {
+        "value": "#0e0d0f",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-50": {
+        "value": "#151416",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-100": {
+        "value": "#1d1c1f",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-300": {
+        "value": "#3d3a45",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-400": {
+        "value": "#5c5869",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-500": {
+        "value": "#7d7a8a",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-600": {
+        "value": "#9d9aaa",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-700": {
+        "value": "#c0bece",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-800": {
+        "value": "#e0deea",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-50": {
+        "value": "#121316",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-100": {
+        "value": "#1a1c21",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-200": {
+        "value": "#262930",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-300": {
+        "value": "#3a3e48",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-400": {
+        "value": "#5c6270",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-500": {
+        "value": "#8b919e",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-600": {
+        "value": "#a8adb8",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-700": {
+        "value": "#c5c9d1",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-800": {
+        "value": "#e2e4e8",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-low": {
+        "value": "rgba(255,255,255,0.18)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-mid": {
+        "value": "rgba(255,255,255,0.45)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-high": {
+        "value": "rgba(255,255,255,0.87)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-70": {
+        "value": "rgba(255,255,255,0.7)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-full": {
+        "value": "#ffffff",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-brand-deep": {
+        "value": "var(--primitives-color-purple-900)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-lavender": {
+        "value": "var(--primitives-color-purple-500)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-action": {
+        "value": "var(--primitives-color-violet-500)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-action-muted": {
+        "value": "color-mix(in srgb, var(--semantic-color-brand-action) 15%, transparent)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-action-muted-hover": {
+        "value": "color-mix(in srgb, var(--semantic-color-brand-action) 25%, transparent)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-action-muted-active": {
+        "value": "color-mix(in srgb, var(--semantic-color-brand-action) 35%, transparent)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-amber": {
+        "value": "var(--primitives-color-amber-300)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-amber-dark": {
+        "value": "var(--primitives-color-amber-500)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-ink": {
+        "value": "#151416",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-ink-hover": {
+        "value": "#2a2830",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-ink-active": {
+        "value": "#0e0d0f",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-surface-bg": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-0)",
+          "website": "var(--primitives-color-neutral-0)"
+        }
+      },
+      "--semantic-color-surface-default": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-50)",
+          "website": "var(--primitives-color-neutral-50)"
+        }
+      },
+      "--semantic-color-surface-raised": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-color-surface-hover": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-color-surface-table-body": {
+        "value": "var(--semantic-color-gray-50)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-surface-table-emphasized": {
+        "value": "var(--semantic-color-gray-100)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-border-default": {
+        "value": "rgba(255,255,255,0.07)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-border-lavender": {
+        "value": "rgba(196,145,229,0.14)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-border-amber": {
+        "value": "rgba(243,208,160,0.14)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-border-focus": {
+        "value": "var(--primitives-color-purple-500)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-text-primary": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-color-text-secondary": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-70)",
+          "website": "var(--primitives-color-white-70)"
+        }
+      },
+      "--semantic-color-text-muted": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-mid)",
+          "website": "var(--primitives-color-white-mid)"
+        }
+      },
+      "--semantic-color-text-dim": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-low)",
+          "website": "var(--primitives-color-white-low)"
+        }
+      },
+      "--semantic-color-text-lavender": {
+        "value": "var(--primitives-color-purple-500)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-text-amber": {
+        "value": "var(--primitives-color-amber-300)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-status-success": {
+        "value": "#34d399",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-status-warning": {
+        "value": "#fbbf24",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-status-error": {
+        "value": "#f87171",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-status-info": {
+        "value": "#60a5fa",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-card-padding": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-section-gap": {
+        "value": "var(--primitives-spacing-10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-component-gap": {
+        "value": "var(--primitives-spacing-3)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-page-block": {
+        "value": "calc(var(--primitives-spacing-24) + var(--primitives-spacing-1))",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-site-title-to-body": {
+        "value": "calc(var(--semantic-typography-title-font-size) * 0.5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-site-body-to-cta": {
+        "value": "calc(var(--semantic-typography-body-font-size) * 1.6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-card": {
+        "value": "var(--primitives-borderRadius-lg)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-item": {
+        "value": "8",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-modal": {
+        "value": "var(--primitives-borderRadius-3xl)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-button": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-input": {
+        "value": "var(--primitives-borderRadius-md)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-badge": {
+        "value": "var(--primitives-borderRadius-sm)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-bg": {
+        "value": "var(--semantic-color-brand-action)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-bg-hover": {
+        "value": "var(--primitives-color-violet-600)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-bg-active": {
+        "value": "var(--primitives-color-violet-700)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-bg-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-component-button-primary-text": {
+        "value": "#ffffff",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-text-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-400)",
+          "website": "var(--primitives-color-neutral-400)"
+        }
+      },
+      "--semantic-component-button-primary-border": {
+        "value": "rgba(0,0,0,0)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-height": {
+        "value": "var(--primitives-spacing-8)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-padding-x": {
+        "value": "var(--primitives-spacing-4)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-padding-x-icon": {
+        "value": "16px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-height": {
+        "value": "var(--primitives-spacing-10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-padding-x": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-padding-x-icon": {
+        "value": "var(--primitives-spacing-5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-font-size": {
+        "value": "14px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-height": {
+        "value": "var(--primitives-spacing-12)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-padding-x": {
+        "value": "28px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-padding-x-icon": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-font-size": {
+        "value": "15px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-bg": {
+        "value": "rgba(0,0,0,0)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-bg-hover": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-component-button-secondary-bg-active": {
+        "value": "var(--primitives-color-neutral-200)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-text": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-component-button-secondary-text-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-400)",
+          "website": "var(--primitives-color-neutral-400)"
+        }
+      },
+      "--semantic-component-button-secondary-border": {
+        "value": "rgba(255,255,255,0.14)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-border-hover": {
+        "value": "rgba(255,255,255,0.28)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-height": {
+        "value": "var(--primitives-spacing-8)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-padding-x": {
+        "value": "var(--primitives-spacing-4)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-padding-x-icon": {
+        "value": "16px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-height": {
+        "value": "var(--primitives-spacing-10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-padding-x": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-padding-x-icon": {
+        "value": "var(--primitives-spacing-5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-font-size": {
+        "value": "14px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-height": {
+        "value": "var(--primitives-spacing-12)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-padding-x": {
+        "value": "28px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-padding-x-icon": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-font-size": {
+        "value": "15px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-bg": {
+        "value": "rgba(0,0,0,0)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-bg-hover": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-component-button-ghost-bg-active": {
+        "value": "var(--primitives-color-neutral-200)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-text": {
+        "value": "var(--semantic-component-button-secondary-text)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-text-hover": {
+        "value": "var(--semantic-component-button-secondary-text)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-height": {
+        "value": "var(--primitives-spacing-8)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-padding-x": {
+        "value": "var(--primitives-spacing-4)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-padding-x-icon": {
+        "value": "16px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-height": {
+        "value": "var(--primitives-spacing-10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-padding-x": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-padding-x-icon": {
+        "value": "var(--primitives-spacing-5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-font-size": {
+        "value": "14px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-height": {
+        "value": "var(--primitives-spacing-12)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-padding-x": {
+        "value": "28px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-padding-x-icon": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-font-size": {
+        "value": "15px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-text": {
+        "value": "#291433",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-text-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-400)",
+          "website": "var(--primitives-color-neutral-400)"
+        }
+      },
+      "--semantic-component-button-gradient-default-from": {
+        "value": "var(--primitives-color-purple-300)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-default-to": {
+        "value": "var(--primitives-color-amber-300)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-hover-from": {
+        "value": "var(--primitives-color-purple-200)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-hover-to": {
+        "value": "var(--primitives-color-amber-200)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-active-from": {
+        "value": "var(--primitives-color-purple-400)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-active-to": {
+        "value": "var(--primitives-color-amber-400)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-bg": {
+        "value": "var(--semantic-color-brand-ink)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-bg-hover": {
+        "value": "var(--semantic-color-brand-ink-hover)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-bg-active": {
+        "value": "var(--semantic-color-brand-ink-active)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-bg-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-component-button-ink-text": {
+        "value": "#ffffff",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-text-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-400)",
+          "website": "var(--primitives-color-neutral-400)"
+        }
+      },
+      "--semantic-component-navbar-bg": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-50)",
+          "website": "var(--primitives-color-neutral-50)"
+        }
+      },
+      "--semantic-component-navbar-height": {
+        "value": "40px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navbar-padding-x": {
+        "value": "0px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navbar-gap": {
+        "value": "4px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-default-bg": {
+        "value": "rgba(0,0,0,0)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-default-bg-hover": {
+        "value": "#211f24",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-default-text": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-mid)",
+          "website": "var(--primitives-color-white-mid)"
+        }
+      },
+      "--semantic-component-navitem-default-text-hover": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-component-navitem-active-bg": {
+        "value": "rgba(196,145,229,0.2)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-active-text": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-component-navitem-height": {
+        "value": "40px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-padding-x": {
+        "value": "40px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-padding-y": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-radius": {
+        "value": "100px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-bg": {
+        "value": "#202022",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-label": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-component-tag-padding-x": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-padding-y": {
+        "value": "4px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-gap": {
+        "value": "8px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-height": {
+        "value": "24px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-radius": {
+        "value": "8px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-size": {
+        "value": "8px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-active": {
+        "value": "#b1ff5e",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-warning": {
+        "value": "#fbbf24",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-error": {
+        "value": "#f87171",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-neutral": {
+        "value": "#9990a9",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-lavender": {
+        "value": "var(--semantic-color-brand-lavender)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontWeight-bold": {
+        "value": "700",
+        "products": [
+          "website"
+        ]
+      }
+    },
+    "[data-theme=\"light\"]": {
+      "--primitives-color-neutral-200": {
+        "value": "#e8e3e3",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-neutral-0": {
+        "value": "#f1eeee",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-50": {
+        "value": "#ffffff",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-100": {
+        "value": "#f7f5f5",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-300": {
+        "value": "#ccc1c1",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-400": {
+        "value": "#a99393",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-500": {
+        "value": "#8d7272",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-600": {
+        "value": "#6c5656",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-700": {
+        "value": "#4b3a3a",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-neutral-800": {
+        "value": "#2e2323",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-50": {
+        "value": "#f8f9fb",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-100": {
+        "value": "#f1f3f6",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-200": {
+        "value": "#e5e8ed",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-300": {
+        "value": "#c9ced6",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-400": {
+        "value": "#9aa1ad",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-500": {
+        "value": "#6b7280",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-600": {
+        "value": "#525866",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-700": {
+        "value": "#3d4450",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-gray-800": {
+        "value": "#2a2f38",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-low": {
+        "value": "rgba(0,0,0,0.08)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-mid": {
+        "value": "rgba(0,0,0,0.45)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-high": {
+        "value": "rgba(0,0,0,0.78)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-70": {
+        "value": "rgba(0,0,0,0.70)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-ink-full": {
+        "value": "#2e2323",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-brand-deep": {
+        "value": "var(--primitives-color-purple-900)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-lavender": {
+        "value": "var(--primitives-color-purple-500)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-action": {
+        "value": "var(--primitives-color-violet-500)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-action-muted": {
+        "value": "color-mix(in srgb, var(--semantic-color-brand-action) 15%, transparent)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-action-muted-hover": {
+        "value": "color-mix(in srgb, var(--semantic-color-brand-action) 25%, transparent)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-action-muted-active": {
+        "value": "color-mix(in srgb, var(--semantic-color-brand-action) 35%, transparent)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-amber": {
+        "value": "var(--primitives-color-amber-300)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-amber-dark": {
+        "value": "var(--primitives-color-amber-500)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-ink": {
+        "value": "#151416",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-ink-hover": {
+        "value": "#2a2830",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-brand-ink-active": {
+        "value": "#0e0d0f",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-surface-bg": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-0)",
+          "website": "var(--primitives-color-neutral-0)"
+        }
+      },
+      "--semantic-color-surface-default": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-50)",
+          "website": "var(--primitives-color-neutral-50)"
+        }
+      },
+      "--semantic-color-surface-raised": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-color-surface-hover": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-color-surface-table-body": {
+        "value": "var(--semantic-color-gray-50)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-surface-table-emphasized": {
+        "value": "var(--semantic-color-gray-100)",
+        "products": [
+          "app"
+        ]
+      },
+      "--semantic-color-border-default": {
+        "value": "rgba(46,35,35,0.10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-border-lavender": {
+        "value": "rgba(107,63,160,0.18)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-border-amber": {
+        "value": "rgba(143,94,28,0.18)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-border-focus": {
+        "value": "var(--primitives-color-purple-700)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-text-primary": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-color-text-secondary": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-70)",
+          "website": "var(--primitives-color-white-70)"
+        }
+      },
+      "--semantic-color-text-muted": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-mid)",
+          "website": "var(--primitives-color-white-mid)"
+        }
+      },
+      "--semantic-color-text-dim": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-low)",
+          "website": "var(--primitives-color-white-low)"
+        }
+      },
+      "--semantic-color-text-lavender": {
+        "value": "var(--primitives-color-purple-700)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-text-amber": {
+        "value": "var(--primitives-color-amber-700)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-status-success": {
+        "value": "#1aab74",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-status-warning": {
+        "value": "#b8860f",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-status-error": {
+        "value": "#dc2626",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-color-status-info": {
+        "value": "#2563eb",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-card-padding": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-section-gap": {
+        "value": "var(--primitives-spacing-10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-component-gap": {
+        "value": "var(--primitives-spacing-3)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-page-block": {
+        "value": "calc(var(--primitives-spacing-24) + var(--primitives-spacing-1))",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-site-title-to-body": {
+        "value": "calc(var(--semantic-typography-title-font-size) * 0.5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-spacing-site-body-to-cta": {
+        "value": "calc(var(--semantic-typography-body-font-size) * 1.6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-card": {
+        "value": "var(--primitives-borderRadius-lg)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-item": {
+        "value": "8",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-modal": {
+        "value": "var(--primitives-borderRadius-3xl)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-button": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-input": {
+        "value": "var(--primitives-borderRadius-md)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-borderRadius-badge": {
+        "value": "var(--primitives-borderRadius-sm)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-bg": {
+        "value": "var(--semantic-color-brand-action)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-bg-hover": {
+        "value": "var(--primitives-color-violet-600)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-bg-active": {
+        "value": "var(--primitives-color-violet-700)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-bg-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-component-button-primary-text": {
+        "value": "#ffffff",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-text-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-400)",
+          "website": "var(--primitives-color-neutral-400)"
+        }
+      },
+      "--semantic-component-button-primary-border": {
+        "value": "rgba(0,0,0,0)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-height": {
+        "value": "var(--primitives-spacing-8)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-padding-x": {
+        "value": "var(--primitives-spacing-4)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-padding-x-icon": {
+        "value": "16px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-sm-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-height": {
+        "value": "var(--primitives-spacing-10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-padding-x": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-padding-x-icon": {
+        "value": "var(--primitives-spacing-5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-font-size": {
+        "value": "14px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-md-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-height": {
+        "value": "var(--primitives-spacing-12)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-padding-x": {
+        "value": "28px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-padding-x-icon": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-font-size": {
+        "value": "15px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-primary-lg-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-bg": {
+        "value": "rgba(0,0,0,0)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-bg-hover": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-component-button-secondary-bg-active": {
+        "value": "var(--primitives-color-neutral-200)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-text": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-component-button-secondary-text-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-400)",
+          "website": "var(--primitives-color-neutral-400)"
+        }
+      },
+      "--semantic-component-button-secondary-border": {
+        "value": "rgba(46,35,35,0.14)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-border-hover": {
+        "value": "rgba(46,35,35,0.28)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-height": {
+        "value": "var(--primitives-spacing-8)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-padding-x": {
+        "value": "var(--primitives-spacing-4)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-padding-x-icon": {
+        "value": "16px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-sm-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-height": {
+        "value": "var(--primitives-spacing-10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-padding-x": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-padding-x-icon": {
+        "value": "var(--primitives-spacing-5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-font-size": {
+        "value": "14px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-md-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-height": {
+        "value": "var(--primitives-spacing-12)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-padding-x": {
+        "value": "28px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-padding-x-icon": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-font-size": {
+        "value": "15px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-secondary-lg-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-bg": {
+        "value": "rgba(0,0,0,0)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-bg-hover": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-component-button-ghost-bg-active": {
+        "value": "var(--primitives-color-neutral-200)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-text": {
+        "value": "var(--semantic-component-button-secondary-text)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-text-hover": {
+        "value": "var(--semantic-component-button-secondary-text)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-height": {
+        "value": "var(--primitives-spacing-8)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-padding-x": {
+        "value": "var(--primitives-spacing-4)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-padding-x-icon": {
+        "value": "16px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-sm-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-height": {
+        "value": "var(--primitives-spacing-10)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-padding-x": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-padding-x-icon": {
+        "value": "var(--primitives-spacing-5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-font-size": {
+        "value": "14px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-md-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-height": {
+        "value": "var(--primitives-spacing-12)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-padding-x": {
+        "value": "28px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-padding-x-icon": {
+        "value": "var(--primitives-spacing-6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-font-size": {
+        "value": "15px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-icon-gap": {
+        "value": "6px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ghost-lg-radius": {
+        "value": "var(--primitives-borderRadius-full)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-text": {
+        "value": "#291433",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-text-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-400)",
+          "website": "var(--primitives-color-neutral-400)"
+        }
+      },
+      "--semantic-component-button-gradient-default-from": {
+        "value": "var(--primitives-color-purple-300)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-default-to": {
+        "value": "var(--primitives-color-amber-300)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-hover-from": {
+        "value": "var(--primitives-color-purple-200)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-hover-to": {
+        "value": "var(--primitives-color-amber-200)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-active-from": {
+        "value": "var(--primitives-color-purple-400)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-gradient-active-to": {
+        "value": "var(--primitives-color-amber-400)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-bg": {
+        "value": "var(--semantic-color-brand-ink)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-bg-hover": {
+        "value": "var(--semantic-color-brand-ink-hover)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-bg-active": {
+        "value": "var(--semantic-color-brand-ink-active)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-bg-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-100)",
+          "website": "var(--primitives-color-neutral-100)"
+        }
+      },
+      "--semantic-component-button-ink-text": {
+        "value": "#ffffff",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-button-ink-text-disabled": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-400)",
+          "website": "var(--primitives-color-neutral-400)"
+        }
+      },
+      "--semantic-component-navbar-bg": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-neutral-50)",
+          "website": "var(--primitives-color-neutral-50)"
+        }
+      },
+      "--semantic-component-navbar-height": {
+        "value": "40px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navbar-padding-x": {
+        "value": "0px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navbar-gap": {
+        "value": "4px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-default-bg": {
+        "value": "rgba(0,0,0,0)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-default-bg-hover": {
+        "value": "#ebe5e5",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-default-text": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-mid)",
+          "website": "var(--primitives-color-white-mid)"
+        }
+      },
+      "--semantic-component-navitem-default-text-hover": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-component-navitem-active-bg": {
+        "value": "rgba(196,145,229,0.2)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-active-text": {
+        "products": [
+          "app",
+          "website"
+        ],
+        "values": {
+          "app": "var(--semantic-color-ink-full)",
+          "website": "var(--primitives-color-white-full)"
+        }
+      },
+      "--semantic-component-navitem-height": {
+        "value": "40px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-padding-x": {
+        "value": "40px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-padding-y": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-radius": {
+        "value": "100px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-navitem-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-bg": {
+        "value": "#202022",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-label": {
+        "value": "#ffffff",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-padding-x": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-padding-y": {
+        "value": "4px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-gap": {
+        "value": "8px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-height": {
+        "value": "24px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-radius": {
+        "value": "8px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-font-size": {
+        "value": "12px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-size": {
+        "value": "8px",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-active": {
+        "value": "#b1ff5e",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-warning": {
+        "value": "#fbbf24",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-error": {
+        "value": "#f87171",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-neutral": {
+        "value": "#9990a9",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--semantic-component-tag-dot-lavender": {
+        "value": "var(--semantic-color-brand-lavender)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      "--primitives-fontWeight-bold": {
+        "value": "700",
+        "products": [
+          "website"
+        ]
+      }
+    }
+  },
+  "legacyAliases": [
+    {
+      "name": "--primitives-color-neutral-0",
+      "aliasOf": "--semantic-color-neutral-0",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-neutral-50",
+      "aliasOf": "--semantic-color-neutral-50",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-neutral-100",
+      "aliasOf": "--semantic-color-neutral-100",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-neutral-300",
+      "aliasOf": "--semantic-color-neutral-300",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-neutral-400",
+      "aliasOf": "--semantic-color-neutral-400",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-neutral-500",
+      "aliasOf": "--semantic-color-neutral-500",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-neutral-600",
+      "aliasOf": "--semantic-color-neutral-600",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-neutral-700",
+      "aliasOf": "--semantic-color-neutral-700",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-neutral-800",
+      "aliasOf": "--semantic-color-neutral-800",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-50",
+      "aliasOf": "--semantic-color-gray-50",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-100",
+      "aliasOf": "--semantic-color-gray-100",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-200",
+      "aliasOf": "--semantic-color-gray-200",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-300",
+      "aliasOf": "--semantic-color-gray-300",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-400",
+      "aliasOf": "--semantic-color-gray-400",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-500",
+      "aliasOf": "--semantic-color-gray-500",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-600",
+      "aliasOf": "--semantic-color-gray-600",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-700",
+      "aliasOf": "--semantic-color-gray-700",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-gray-800",
+      "aliasOf": "--semantic-color-gray-800",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-white-low",
+      "aliasOf": "--semantic-color-ink-low",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-white-mid",
+      "aliasOf": "--semantic-color-ink-mid",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-white-high",
+      "aliasOf": "--semantic-color-ink-high",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-white-70",
+      "aliasOf": "--semantic-color-ink-70",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-white-full",
+      "aliasOf": "--semantic-color-ink-full",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-status-success",
+      "aliasOf": "--semantic-color-status-success",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-status-warning",
+      "aliasOf": "--semantic-color-status-warning",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-status-error",
+      "aliasOf": "--semantic-color-status-error",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    },
+    {
+      "name": "--primitives-color-status-info",
+      "aliasOf": "--semantic-color-status-info",
+      "products": [
+        "website"
+      ],
+      "scopes": [
+        "[data-theme=\"dark\"]",
+        "[data-theme=\"light\"]"
+      ]
+    }
+  ],
+  "typography": {
+    "primitives": {
+      "fontSize": {
+        "xs": {
+          "value": "10",
+          "type": "fontSizes",
+          "description": "Eyebrows, table headers"
+        },
+        "sm": {
+          "value": "11",
+          "type": "fontSizes",
+          "description": "Tags, status pills"
+        },
+        "base": {
+          "value": "13",
+          "type": "fontSizes",
+          "description": "Secondary text, captions"
+        },
+        "md": {
+          "value": "15",
+          "type": "fontSizes",
+          "description": "Body copy"
+        },
+        "lg": {
+          "value": "17",
+          "type": "fontSizes",
+          "description": "Subheadings"
+        },
+        "xl": {
+          "value": "20",
+          "type": "fontSizes",
+          "description": "Card titles"
+        },
+        "2xl": {
+          "value": "24",
+          "type": "fontSizes",
+          "description": "Section headings"
+        },
+        "3xl": {
+          "value": "32",
+          "type": "fontSizes",
+          "description": "Page titles"
+        },
+        "4xl": {
+          "value": "44",
+          "type": "fontSizes",
+          "description": "Display"
+        },
+        "5xl": {
+          "value": "60",
+          "type": "fontSizes",
+          "description": "Hero"
+        },
+        "6xl": {
+          "value": "64",
+          "type": "fontSizes",
+          "description": "Data display, large numbers"
+        },
+        "7xl": {
+          "value": "80",
+          "type": "fontSizes",
+          "description": "Editorial hero"
+        },
+        "8xl": {
+          "value": "96",
+          "type": "fontSizes",
+          "description": "Above the fold display"
+        }
+      },
+      "fontWeight": {
+        "regular": {
+          "value": "400",
+          "type": "fontWeights"
+        },
+        "medium": {
+          "value": "500",
+          "type": "fontWeights"
+        },
+        "semibold": {
+          "value": "600",
+          "type": "fontWeights"
+        }
+      },
+      "fontFamily": {
+        "display": {
+          "value": "Charis SIL",
+          "type": "fontFamilies",
+          "description": "Editorial, brand headlines"
+        },
+        "ui": {
+          "value": "Geist",
+          "type": "fontFamilies",
+          "description": "UI, labels, body"
+        },
+        "mono": {
+          "value": "Geist Mono",
+          "type": "fontFamilies",
+          "description": "Reserved — code, technical"
+        }
+      },
+      "lineHeight": {
+        "none": {
+          "value": "100%",
+          "type": "lineHeights"
+        },
+        "tight": {
+          "value": "110%",
+          "type": "lineHeights"
+        },
+        "snug": {
+          "value": "120%",
+          "type": "lineHeights"
+        },
+        "normal": {
+          "value": "140%",
+          "type": "lineHeights"
+        },
+        "relaxed": {
+          "value": "160%",
+          "type": "lineHeights"
+        }
+      },
+      "letterSpacing": {
+        "tighter": {
+          "value": "-0.02em",
+          "type": "letterSpacing"
+        },
+        "tight": {
+          "value": "-0.01em",
+          "type": "letterSpacing"
+        },
+        "normal": {
+          "value": "0em",
+          "type": "letterSpacing"
+        },
+        "wide": {
+          "value": "0.02em",
+          "type": "letterSpacing"
+        },
+        "wider": {
+          "value": "0.06em",
+          "type": "letterSpacing"
+        },
+        "widest": {
+          "value": "0.12em",
+          "type": "letterSpacing"
+        }
+      }
+    },
+    "semantic": {
+      "display": {
+        "hero-lg": {
+          "value": {
+            "fontFamily": "{fontFamily.display}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.8xl}",
+            "lineHeight": "{lineHeight.tight}",
+            "letterSpacing": "{letterSpacing.tighter}"
+          },
+          "type": "typography",
+          "description": "96px — above the fold"
+        },
+        "hero-md": {
+          "value": {
+            "fontFamily": "{fontFamily.display}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.7xl}",
+            "lineHeight": "{lineHeight.tight}",
+            "letterSpacing": "{letterSpacing.tighter}"
+          },
+          "type": "typography",
+          "description": "80px — editorial hero"
+        },
+        "hero-sm": {
+          "value": {
+            "fontFamily": "{fontFamily.display}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.6xl}",
+            "lineHeight": "{lineHeight.tight}",
+            "letterSpacing": "{letterSpacing.tight}"
+          },
+          "type": "typography",
+          "description": "64px — data hero"
+        },
+        "xl": {
+          "value": {
+            "fontFamily": "{fontFamily.display}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.4xl}",
+            "lineHeight": "{lineHeight.snug}",
+            "letterSpacing": "{letterSpacing.tight}"
+          },
+          "type": "typography",
+          "description": "44px — section titles"
+        },
+        "lg": {
+          "value": {
+            "fontFamily": "{fontFamily.display}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.3xl}",
+            "lineHeight": "{lineHeight.snug}",
+            "letterSpacing": "{letterSpacing.tight}"
+          },
+          "type": "typography",
+          "description": "32px — page titles"
+        },
+        "md": {
+          "value": {
+            "fontFamily": "{fontFamily.display}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.2xl}",
+            "lineHeight": "{lineHeight.normal}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "24px — subheadings"
+        }
+      },
+      "ui": {
+        "heading-lg": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "{fontSize.xl}",
+            "lineHeight": "{lineHeight.snug}",
+            "letterSpacing": "{letterSpacing.tight}"
+          },
+          "type": "typography",
+          "description": "20px — card titles"
+        },
+        "heading-xl": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "{fontSize.3xl}",
+            "lineHeight": "{lineHeight.snug}",
+            "letterSpacing": "{letterSpacing.tight}"
+          },
+          "type": "typography",
+          "description": "32px — large UI headings"
+        },
+        "heading-sm": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "{fontSize.lg}",
+            "lineHeight": "{spacing.6}",
+            "letterSpacing": "{letterSpacing.tight}"
+          },
+          "type": "typography",
+          "description": "17px / 24px — subheadings"
+        },
+        "body-lg": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.md}",
+            "lineHeight": "{lineHeight.normal}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "15px — body copy"
+        },
+        "body-sm": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.base}",
+            "lineHeight": "{lineHeight.normal}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "13px — captions"
+        },
+        "label-md": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "12",
+            "lineHeight": "{lineHeight.none}",
+            "letterSpacing": "{letterSpacing.wide}"
+          },
+          "type": "typography",
+          "description": "12px — UI labels"
+        },
+        "label-sm": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "{fontSize.sm}",
+            "lineHeight": "{lineHeight.none}",
+            "letterSpacing": "{letterSpacing.wider}"
+          },
+          "type": "typography",
+          "description": "11px — pills, tags"
+        },
+        "label-xs": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "{fontSize.xs}",
+            "lineHeight": "{lineHeight.none}",
+            "letterSpacing": "{letterSpacing.widest}"
+          },
+          "type": "typography",
+          "description": "10px — table headers"
+        },
+        "label-tag": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "12",
+            "lineHeight": "{lineHeight.none}",
+            "letterSpacing": "0.06em",
+            "textCase": "UPPER"
+          },
+          "type": "typography",
+          "description": "12px allcaps — tag labels"
+        },
+        "button": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "14",
+            "lineHeight": "{lineHeight.none}",
+            "letterSpacing": "{letterSpacing.wide}"
+          },
+          "type": "typography",
+          "description": "14px — button labels"
+        }
+      },
+      "mono": {
+        "lg": {
+          "value": {
+            "fontFamily": "{fontFamily.mono}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "{fontSize.2xl}",
+            "lineHeight": "{lineHeight.snug}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "24px — reserved"
+        },
+        "md": {
+          "value": {
+            "fontFamily": "{fontFamily.mono}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.md}",
+            "lineHeight": "{lineHeight.normal}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "15px — reserved"
+        },
+        "sm": {
+          "value": {
+            "fontFamily": "{fontFamily.mono}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.base}",
+            "lineHeight": "{lineHeight.normal}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "13px — reserved"
+        },
+        "xs": {
+          "value": {
+            "fontFamily": "{fontFamily.mono}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "{fontSize.sm}",
+            "lineHeight": "{lineHeight.none}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "11px — reserved"
+        }
+      },
+      "site": {
+        "title": {
+          "value": {
+            "fontFamily": "{fontFamily.display}",
+            "fontWeight": "{fontWeight.regular}",
+            "fontSize": "clamp(2rem, 1.252rem + 1.56vw, 2.75rem)",
+            "lineHeight": "{lineHeight.tight}",
+            "letterSpacing": "{letterSpacing.tight}"
+          },
+          "type": "typography",
+          "description": "Marketing headlines — fluid 32px (3xl) at 767px → 44px (4xl) at 1536px"
+        },
+        "body": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "{fontSize.md}",
+            "lineHeight": "{lineHeight.normal}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "Marketing body — 15px"
+        },
+        "detail": {
+          "value": {
+            "fontFamily": "{fontFamily.ui}",
+            "fontWeight": "{fontWeight.medium}",
+            "fontSize": "{fontSize.base}",
+            "lineHeight": "{lineHeight.snug}",
+            "letterSpacing": "{letterSpacing.normal}"
+          },
+          "type": "typography",
+          "description": "Marketing detail/caption — 13px"
+        }
+      }
+    },
+    "textVariants": [
+      "display-hero-lg",
+      "display-hero-md",
+      "display-hero-sm",
+      "display-xl",
+      "display-lg",
+      "display-md",
+      "ui-heading-lg",
+      "ui-heading-xl",
+      "ui-heading-sm",
+      "ui-body-lg",
+      "ui-body-sm",
+      "ui-label-md",
+      "ui-label-sm",
+      "ui-label-xs",
+      "ui-label-tag",
+      "ui-button",
+      "mono-lg",
+      "mono-md",
+      "mono-sm",
+      "mono-xs",
+      "title",
+      "body",
+      "detail"
+    ],
+    "inTypographyCssButNotInJson": [
+      {
+        "name": "--semantic-spacing-site-title-to-body",
+        "value": "calc(var(--semantic-typography-title-font-size) * 0.5)",
+        "products": [
+          "app",
+          "website"
+        ]
+      },
+      {
+        "name": "--semantic-spacing-site-body-to-cta",
+        "value": "calc(var(--semantic-typography-body-font-size) * 1.6)",
+        "products": [
+          "app",
+          "website"
+        ]
+      }
+    ]
+  }
+}
